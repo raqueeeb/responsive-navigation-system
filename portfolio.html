@@ -1,1 +1,44 @@
-<!-- temporary -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of navigation and website projects">
+  <meta name="author" content="Syed Sumaan Sajid">
+  <title>Portfolio | Navigo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+  <main id="main">
+    <section class="page-hero">
+      <div class="container reveal">
+        <p class="crumbs"><a href="index.html">Home</a> / Portfolio</p>
+        <h1>Selected work</h1>
+        <p>Use the filters to show only one category of project.</p>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Websites</button>
+          <button class="filter-btn" type="button" data-filter="app" aria-pressed="false">Apps</button>
+          <button class="filter-btn" type="button" data-filter="ui" aria-pressed="false">UI Kits</button>
+        </div>
+        <div class="grid-3">
+          <article class="project reveal" data-category="web"><div class="thumb" style="background:linear-gradient(135deg,#1d4ed8,#60a5fa)">Harbor Co.</div><div class="body"><span class="tag">Website</span><h3>Harbor Company Site</h3><p>Corporate site with a mega-menu and mobile drawer.</p></div></article>
+          <article class="project reveal" data-category="app"><div class="thumb" style="background:linear-gradient(135deg,#059669,#34d399)">FitTrack</div><div class="body"><span class="tag">App</span><h3>Fitness Dashboard</h3><p>Dashboard with tab navigation and sticky side menu.</p></div></article>
+          <article class="project reveal" data-category="ui"><div class="thumb" style="background:linear-gradient(135deg,#7c3aed,#c4b5fd)">Nova Kit</div><div class="body"><span class="tag">UI Kit</span><h3>Nav Component Kit</h3><p>Reusable navbar, drawer and dropdown components.</p></div></article>
+          <article class="project reveal" data-category="web"><div class="thumb" style="background:linear-gradient(135deg,#ea580c,#fdba74)">Bakery</div><div class="body"><span class="tag">Website</span><h3>Local Bakery Site</h3><p>Single-page menu with smooth scrolling anchors.</p></div></article>
+          <article class="project reveal" data-category="app"><div class="thumb" style="background:linear-gradient(135deg,#0f766e,#5eead4)">Learn+</div><div class="body"><span class="tag">App</span><h3>Course Platform</h3><p>Lesson navigation with breadcrumbs and progress.</p></div></article>
+          <article class="project reveal" data-category="ui"><div class="thumb" style="background:linear-gradient(135deg,#be123c,#fda4af)">Pulse UI</div><div class="body"><span class="tag">UI Kit</span><h3>Mobile Tab Bar Set</h3><p>Bottom tab bars and icon navigation patterns.</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="js/navigation.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
