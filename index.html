@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Navigo - a responsive navigation system demo">
+  <meta name="author" content="Syed Sumaan Sajid">
+  <title>Home | Navigo</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <span class="eyebrow">Responsive Navigation System</span>
+          <h1>Navigation that works on every screen</h1>
+          <p class="lead">Navigo is a demonstration site built to show a complete responsive navigation system: a sticky header, a dropdown menu, an off-canvas mobile drawer, keyboard support and an accessible focus order.</p>
+          <div class="hero-actions"><a class="btn btn-primary" href="services.html">Explore services</a><a class="btn btn-outline" href="portfolio.html">View portfolio</a></div>
+        </div>
+        <div class="hero-card reveal" aria-hidden="true">
+          <div class="mock-bar"><i></i><i></i><i></i></div>
+          <div class="mock-nav"><span class="on">Home</span><span>About</span><span>Services</span><span>Portfolio</span></div>
+          <div class="mock-body"><div class="mock-line"></div><div class="mock-line mid"></div><div class="mock-line short"></div></div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Features</span><h2>Built for every device</h2><p>Each part of the navigation adapts to the screen size, so visitors always find their way.</p></div>
+        <div class="grid-3">
+          <article class="card reveal"><div class="icon">&#9776;</div><h3>Adaptive menu</h3><p>A full horizontal bar on desktop becomes an off-canvas drawer below 900 px.</p></article>
+          <article class="card reveal"><div class="icon">&#8595;</div><h3>Dropdown submenus</h3><p>Hover on desktop, tap on mobile. Submenus open and close without page jumps.</p></article>
+          <article class="card reveal"><div class="icon">&#9000;</div><h3>Keyboard friendly</h3><p>Tab through every link, press Escape to close the menu, and see clear focus rings.</p></article>
+          <article class="card reveal"><div class="icon">&#9673;</div><h3>Active page cues</h3><p>The link for the current page is highlighted so visitors know where they are.</p></article>
+          <article class="card reveal"><div class="icon">&#8679;</div><h3>Shadow on scroll</h3><p>The header gains a soft shadow once the visitor scrolls, keeping it visually anchored.</p></article>
+          <article class="card reveal"><div class="icon">&#10003;</div><h3>Single source config</h3><p>Every page renders the same menu from one JavaScript configuration file.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="band">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">How it works</span><h2>Four steps from click to content</h2></div>
+        <ol class="steps">
+          <li class="reveal"><h3>Load</h3><p>The page loads the stylesheet and the navigation script.</p></li>
+          <li class="reveal"><h3>Render</h3><p>The script builds the header and footer from the config.</p></li>
+          <li class="reveal"><h3>Adapt</h3><p>Media queries choose between the desktop bar and the mobile drawer.</p></li>
+          <li class="reveal"><h3>Navigate</h3><p>The visitor moves between pages with the active link highlighted.</p></li>
+        </ol>
+      </div>
+    </section>
+    <section><div class="container stats">
+      <div class="stat reveal"><strong>6</strong><span>Linked pages</span></div><div class="stat reveal"><strong>3</strong><span>Breakpoints</span></div><div class="stat reveal"><strong>1</strong><span>Shared nav config</span></div><div class="stat reveal"><strong>0</strong><span>Frameworks used</span></div>
+    </div></section>
+    <section style="padding-top:0"><div class="container"><div class="cta reveal"><h2>Ready to see the menu in action?</h2><p>Resize your browser or open this site on a phone to watch the navigation change shape.</p><a class="btn btn-primary" href="contact.html">Get in touch</a></div></div></section>
+  </main>
+  <footer class="site-footer" id="site-footer"></footer>
+  <script src="js/navigation.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
